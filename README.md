@@ -80,7 +80,8 @@ A powerful web-based tool for extracting hidden metadata from online documents. 
 
 # Manual Installation
 
-Follow the link below, copy and install the script manually using nano....
+Follow the link below, copy and install the script manually using nano: 
+**https://gist.github.com/techenthusiast167/15538980658e65fef95f3c3e838ce196**
 
 **Example**: 
 
